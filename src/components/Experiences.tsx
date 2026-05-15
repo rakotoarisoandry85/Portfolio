@@ -11,6 +11,7 @@ import imgPHP from "../assets/techno/php.png";
 import imgSYMFONY from "../assets/techno/symfony.png";
 import imgLARAVEL from "../assets/techno/laravel.png";
 import imgPYTHON from "../assets/techno/python.png";
+import imgDOCKER from "../assets/techno/docker.png";
 
 import thinknat from "../assets/companies/Logo.png";
 import dpe from "../assets/companies/dpe.png";
@@ -31,8 +32,8 @@ const skills = [
     { id: 9, name: "Laravel", image: imgLARAVEL },
     { id: 10, name: "Symfony", image: imgSYMFONY },
     { id: 11, name: "Python", image: imgPYTHON },
+    { id: 12, name: "Docker", image: imgDOCKER },
 ];
-
 
 const experiences = [
     {

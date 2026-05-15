@@ -87,7 +87,7 @@ const projects = [
     description:
       "Jeu React joueur contre IA avec placement de navires, tirs alternés et logique de victoire.",
     technologies: ["React", "JavaScript", "CSS"],
-    demoLink: "#",
+    demoLink: "https://react-combat-naval.vercel.app/",
     repoLink: "https://github.com/rakotoarisoandry85/react_combat_naval.git",
     image: img14,
   },
