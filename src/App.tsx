@@ -5,6 +5,7 @@ import Footer from "./components/Footer";
 import Home from "./components/Home";
 import Navbar from "./components/Navbar";
 import Projects from "./components/Projects";
+import ScrollToHomeButton from "./components/ScrollToHomeButton";
 
 export default function App() {
   return (
@@ -16,6 +17,7 @@ export default function App() {
         <Experiences />
         <Projects />
       </main>
+      <ScrollToHomeButton />
       <Footer />
     </div>
   )
