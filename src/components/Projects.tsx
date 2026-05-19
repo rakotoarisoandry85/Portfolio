@@ -77,7 +77,7 @@ const projects = [
     description:
       "Application fullstack avec filtres, tri, pagination, détails animés et interface responsive.",
     technologies: ["React", "Python", "FastAPI"],
-    demoLink: "#",
+    demoLink: "https://pokedex-fullstack-git-main-andry-s-projects.vercel.app/",
     repoLink: "https://github.com/rakotoarisoandry85/pokedex-fullstack",
     image: img13,
   },
