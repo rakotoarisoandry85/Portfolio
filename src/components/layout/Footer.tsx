@@ -9,10 +9,12 @@ const Footer = () => {
                     <Keyboard size={22} aria-hidden="true" />
                 </span>
                 <div>
-                    <p className="font-bold">
-                        ANDRY <span className="text-[var(--color-warm)]">DEV</span>
+                    <p className="text-[var(--color-muted)]">
+                        ANDRY <span className="text-[var(--color-primary)]">DEV</span>
                     </p>
-                    <p>Copyright © {new Date().getFullYear()} - Tous droits réservés</p>
+                    <p className="text-[var(--color-muted)]">
+                        Copyright © {new Date().getFullYear()} - Tous droits réservés
+                    </p>
                 </div>
             </aside>
             <nav aria-label="Réseaux sociaux">

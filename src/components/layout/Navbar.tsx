@@ -1,0 +1,104 @@
+import { useState } from "react";
+import { Keyboard, Menu, X } from "lucide-react";
+import { useNavigation } from "../../hooks/NavigationContext";
+import ThemeToggle from "../ThemeToggle";
+
+const navLinks = [
+  { id: "Home",        label: "Accueil"      },
+  { id: "About",       label: "À propos"     },
+  { id: "Experiences", label: "Expériences"  },
+  { id: "Projects",    label: "Projets"      },
+];
+
+function Navbar(): JSX.Element {
+  const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
+  const { navigateTo } = useNavigation();
+
+  const handleNavClick = (id: string): void => {
+    navigateTo(id);
+    setIsMobileMenuOpen(false);
+  };
+
+  return (
+    <>
+      <header className="site-header">
+        <div className="nav-shell">
+
+          {/* ── Logo ─────────────────────────────────────────────── */}
+          <a href="#Home" className="brand-link" aria-label="Retour à l'accueil">
+            <span className="brand-mark">
+              <Keyboard size={22} aria-hidden="true" />
+            </span>
+            <span className="text-[var(--color-muted)]">
+              ANDRY <span className="text-[var(--color-primary)]">DEV</span>
+            </span>
+          </a>
+
+          {/* ── Liens desktop ────────────────────────────────────── */}
+          <nav className="nav-links" aria-label="Navigation principale">
+            {navLinks.map((link) => (
+              <button
+                key={link.id}
+                type="button"
+                onClick={() => handleNavClick(link.id)}
+                className="nav-link"
+              >
+                {link.label}
+              </button>
+            ))}
+          </nav>
+
+          {/* ── Actions droite ───────────────────────────────────── */}
+          <div className="flex items-center gap-2">
+            {/* Visible uniquement en desktop */}      
+          
+            <ThemeToggle />
+       
+            {/* Burger mobile */}
+            <button
+              type="button"
+              onClick={() => setIsMobileMenuOpen(!isMobileMenuOpen)}
+              className="icon-button md:hidden"
+              aria-label={isMobileMenuOpen ? "Fermer le menu" : "Ouvrir le menu"}
+              aria-expanded={isMobileMenuOpen}
+            >
+              {isMobileMenuOpen ? <X size={22} /> : <Menu size={22} />}
+            </button>
+          </div>
+
+        </div>
+      </header>
+
+      {/* ── Menu mobile ──────────────────────────────────────────── */}
+      <div className={`mobile-panel md:hidden ${isMobileMenuOpen ? "is-open" : ""}`}>
+        <nav aria-label="Navigation mobile">
+          {navLinks.map((link) => (
+            <button
+              key={link.id}
+              type="button"
+              onClick={() => handleNavClick(link.id)}
+              className="nav-link text-left"
+            >
+              {link.label}
+            </button>
+          ))}
+        </nav>
+
+        {/* Toggle aussi disponible dans le menu mobile */}
+        <div className="px-4 py-2 border-t border-[var(--color-line)]">
+          <ThemeToggle />
+        </div>
+      </div>
+
+      {isMobileMenuOpen && (
+        <div
+          className="mobile-overlay md:hidden"
+          onClick={() => setIsMobileMenuOpen(false)}
+          aria-hidden="true"
+        />
+      )}
+    </>
+  );
+}
+
+export default Navbar;
