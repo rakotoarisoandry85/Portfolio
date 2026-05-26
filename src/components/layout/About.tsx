@@ -1,32 +1,36 @@
-import Title from "../Title";
+import Title from "../ux/Title";
 import img from "../../assets/fotios-photos.jpg";
 import { CalendarSync, LetterText, Paintbrush } from "lucide-react";
-import AnimatedContent from "../AnimatedContent";
+import AnimatedContent from "../ux/AnimatedContent";
 import { useNavigation } from "../../hooks/NavigationContext";
+import { useLanguage } from "../../hooks/LanguageContext";
 
-const aboutSections = [
-  {
-    id: 1,
-    title: "Développeur Frontend",
-    description: "Je construis des interfaces lisibles, réactives et faciles à parcourir.",
-    icon: <LetterText size={24} />,
-  },
-  {
-    id: 2,
-    title: "Développeur Backend",
-    description: "Je conçois des APIs robustes et des bases de données adaptées aux usages métier.",
-    icon: <CalendarSync size={24} />,
-  },
-  {
-    id: 3,
-    title: "Passionné par l'UI/UX",
-    description: "Je cherche l'équilibre entre esthétique, clarté et efficacité pour l'utilisateur.",
-    icon: <Paintbrush size={24} />,
-  },
-];
+
 
 function About() {
   const { getSectionKey } = useNavigation();
+    const { t } = useLanguage();
+
+  const aboutSections = [
+    {
+      id: 1,
+      title: t("about.frontend"),
+      description: t("about.frontendDesc"),
+      icon: <LetterText size={24} />,
+    },
+    {
+      id: 2,
+      title: t("about.backend"),
+      description: t("about.backendDesc"),
+      icon: <CalendarSync size={24} />,
+    },
+    {
+      id: 3,
+      title: t("about.uiux"),
+      description: t("about.uiuxDesc"),
+      icon: <Paintbrush size={24} />,
+    },
+  ];
 
   // Cette clé change à chaque clic navbar vers "About",
   // ce qui force le remount de tous les AnimatedContent → animations rejouées.
@@ -53,11 +57,9 @@ function About() {
             threshold={0.1}
             delay={0}
           >
-            <Title title="À propos" />
+            <Title title={t("about.title")} />
             <p className="section-intro">
-              Mon profil rassemble développement web, gestion de projets numériques
-              et curiosité pour l'intelligence artificielle. J'aime transformer des
-              besoins concrets en parcours simples, cohérents et maintenables.
+              {t("about.description")}
             </p>
           </AnimatedContent>
 

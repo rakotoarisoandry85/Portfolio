@@ -1,7 +1,8 @@
 import { Github, Video } from "lucide-react";
-import Title from "../Title";
-import AnimatedContent from "../AnimatedContent";
+import Title from "../ux/Title";
+import AnimatedContent from "../ux/AnimatedContent";
 import { useNavigation } from "../../hooks/NavigationContext";
+import { useLanguage } from "../../hooks/LanguageContext";
 
 import img7 from "../../assets/projects/7.png";
 import img8 from "../../assets/projects/8.png";
@@ -12,92 +13,85 @@ import img12 from "../../assets/projects/12.png";
 import img13 from "../../assets/projects/13.png";
 import img14 from "../../assets/projects/14.png";
 
-const projects = [
-  {
-    id: 1,
-    title: "Portfolio interactif",
-    description:
-      "Portfolio conçu en React, TypeScript et DaisyUI pour présenter mon profil, mes expériences et mes réalisations.",
-    technologies: ["React", "Tailwind CSS", "TypeScript"],
-    demoLink: "#",
-    repoLink: "#",
-    image: img10,
-  },
-  {
-    id: 2,
-    title: "Site web ThinkNat",
-    description:
-      "Site vitrine valorisant des produits artisanaux et locaux, avec une interface d'administration dédiée.",
-    technologies: ["Symfony", "Bootstrap", "MySQL"],
-    demoLink: "https://youtu.be/kYwdAiTJOWk",
-    repoLink: "#",
-    image: img11,
-  },
-  {
-    id: 3,
-    title: "Ambassade de Chine",
-    description:
-      "Site web et back-office pour organiser des contenus culturels, touristiques et événementiels.",
-    technologies: ["Symfony", "CSS", "MySQL"],
-    demoLink: "https://youtu.be/hwK9rQuMPB4",
-    repoLink: "#",
-    image: img12,
-  },
-  {
-    id: 4,
-    title: "Formafusion Agenda",
-    description:
-      "Développement front, back et maintenance d'un module agenda pour une plateforme de gestion de formation.",
-    technologies: ["Laravel", "jQuery", "MySQL"],
-    demoLink: "https://youtu.be/lhJYq9pvrdk",
-    repoLink: "#",
-    image: img7,
-  },
-  {
-    id: 5,
-    title: "Formafusion Lieu & Salle",
-    description:
-      "Module de gestion des lieux et salles pensé pour simplifier l'organisation des sessions de formation.",
-    technologies: ["Laravel", "JavaScript", "MySQL"],
-    demoLink: "#",
-    repoLink: "#",
-    image: img8,
-  },
-  {
-    id: 6,
-    title: "Formafusion Catalogue",
-    description:
-      "Catalogue de formations avec fonctionnalités de gestion et consultation adaptées aux centres de formation.",
-    technologies: ["Laravel", "jQuery", "MySQL"],
-    demoLink: "#",
-    repoLink: "#",
-    image: img9,
-  },
-  {
-    id: 7,
-    title: "Pokedex",
-    description:
-      "Application fullstack avec filtres, tri, pagination, détails animés et interface responsive.",
-    technologies: ["React", "Python", "FastAPI"],
-    demoLink: "https://pokedex-fullstack-one.vercel.app",
-    repoLink: "https://github.com/rakotoarisoandry85/pokedex-fullstack",
-    image: img13,
-  },
-  {
-    id: 8,
-    title: "Mini jeu de combat naval",
-    description:
-      "Jeu React joueur contre IA avec placement de navires, tirs alternés et logique de victoire.",
-    technologies: ["React", "JavaScript", "CSS"],
-    demoLink: "https://react-combat-naval.vercel.app/",
-    repoLink: "https://github.com/rakotoarisoandry85/react_combat_naval.git",
-    image: img14,
-  },
-];
 
 const Projects = () => {
   const { getSectionKey } = useNavigation();
   const animKey = getSectionKey("Projects");
+  const { t } = useLanguage();
+  const projectsList = [
+    {
+      id: 1,
+      title: t("projects.portfolio"),
+      description: t("projects.portfolioDesc"),
+      technologies: ["React", "Tailwind CSS", "TypeScript"],
+      demoLink: "#",
+      repoLink: "#",
+      image: img10,
+    },
+    {
+      id: 2,
+      title: t("projects.thinkNatWeb"),
+      description: t("projects.thinkNatDesc"),
+      technologies: ["Symfony", "Bootstrap", "MySQL"],
+      demoLink: "https://youtu.be/kYwdAiTJOWk",
+      repoLink: "#",
+      image: img11,
+    },
+    {
+      id: 3,
+      title: t("projects.chinaWeb"),
+      description: t("projects.chinaDesc"),
+      technologies: ["Symfony", "CSS", "MySQL"],
+      demoLink: "https://youtu.be/hwK9rQuMPB4",
+      repoLink: "#",
+      image: img12,
+    },
+    {
+      id: 4,
+      title: t("projects.formafusionAgenda"),
+      description: t("projects.formafusionAgendaDesc"),
+      technologies: ["Laravel", "jQuery", "MySQL"],
+      demoLink: "https://youtu.be/lhJYq9pvrdk",
+      repoLink: "#",
+      image: img7,
+    },
+    {
+      id: 5,
+      title: t("projects.formafusionLieu"),
+      description: t("projects.formafusionLieuDesc"),
+      technologies: ["Laravel", "JavaScript", "MySQL"],
+      demoLink: "#",
+      repoLink: "#",
+      image: img8,
+    },
+    {
+      id: 6,
+      title: t("projects.formafusionCatalogue"),
+      description: t("projects.formafusionCatalogueDesc"),
+      technologies: ["Laravel", "jQuery", "MySQL"],
+      demoLink: "#",
+      repoLink: "#",
+      image: img9,
+    },
+    {
+      id: 7,
+      title: t("projects.pokedex"),
+      description: t("projects.pokedexDesc"),
+      technologies: ["React", "Python", "FastAPI"],
+      demoLink: "https://pokedex-fullstack-one.vercel.app",
+      repoLink: "https://github.com/rakotoarisoandry85/pokedex-fullstack",
+      image: img13,
+    },
+    {
+      id: 8,
+      title: t("projects.battleship"),
+      description: t("projects.battleshipDesc"),
+      technologies: ["React", "JavaScript", "CSS"],
+      demoLink: "https://react-combat-naval.vercel.app/",
+      repoLink: "https://github.com/rakotoarisoandry85/react_combat_naval.git",
+      image: img14,
+    },
+  ];
 
   return (
     <section className="section-shell" id="Projects">
@@ -116,16 +110,15 @@ const Projects = () => {
         threshold={0.1}
         delay={0}
       >
-        <Title title="Mes projets" />
+         <Title title={t("projects.title")} />
         <p className="section-intro">
-          Une sélection de projets web couvrant conception d'interfaces,
-          développement backend, intégration d'APIs et logique applicative.
+          {t("projects.description")}
         </p>
       </AnimatedContent>
 
       {/* ── Grille de projets : cascade verticale ────────────────── */}
       <div className="projects-grid">
-        {projects.map((project) => {
+        {projectsList.map((project) => {
           const hasDemo = project.demoLink !== "#";
           const hasRepo = project.repoLink !== "#";
 

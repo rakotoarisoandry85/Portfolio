@@ -1,36 +1,37 @@
 import { ArrowRight, Mail } from "lucide-react";
 import img from "../../assets/Img.jpg";
-import BlurText from "../BlurText";
+import BlurText from "../ux/BlurText";
 import { useNavigation } from "../../hooks/NavigationContext";
-import AnimatedContent from "../AnimatedContent";
+import AnimatedContent from "../ux/AnimatedContent";
+import { useLanguage } from "../../hooks/LanguageContext";
 
 const handleAnimationComplete = () => {
   console.log('Animation completed!');
 };
 
-const highlights = [
-  { id: 1, label: "Stack principale", value: "React, Laravel, Symfony" },
-  { id: 2, label: "Approche", value: "Front, back et gestion projet" },
-  { id: 3, label: "Domaines", value: "Web, APIs et bases de données" },
-];
-
 function Home() {
     const { getSectionKey } = useNavigation();
     const animKey = getSectionKey("Home");
+    const { t } = useLanguage();
+    const highlights = [
+      { id: 1, label: t("home.stack"), value: "React, Laravel, Symfony" },
+      { id: 2, label: t("home.approach"), value: t("home.approachValue") },
+      { id: 3, label: t("home.domains"), value: t("home.domainsValue") },
+    ];
     
-  return (
+ return (
     <section id="Home" className="section-shell hero-section">
       <div className="hero-copy">
-        <span className="eyebrow">Développeur fullstack</span>
+        <span className="eyebrow">{t("home.eyebrow")}</span>
          
         <h1>
-          Bonjour, je suis <span>Andry</span>.
+          {t("home.greeting")} <span>{t("home.title")}</span>.
         </h1>
         
         <div id="home-blur-text">
           <BlurText
             key={`${animKey}`}
-            text="Ingénieur en Informatique de Gestion, spécialisé en Génie Logiciel et Intelligence Artificielle, je conçois des applications web solides avec React, Laravel et Symfony. Mon travail relie interfaces claires, APIsfiables et bases de données bien structurées pour répondre aux besoins réels des entreprises."
+            text={t("home.description")}
             delay={200}
             animateBy="words"
             direction="top"
@@ -42,11 +43,11 @@ function Home() {
 
         <div className="hero-actions">
           <a href="#Projects" className="btn portfolio-button button-primary">
-            Voir mes projets
+            {t("home.viewProjects")}
             <ArrowRight className="w-5 h-5" aria-hidden="true" />
           </a>
           <a href="#Contact" className="btn portfolio-button button-secondary">
-            Contactez-moi
+            {t("home.contact")}
             <Mail className="w-5 h-5" aria-hidden="true" />
           </a>
         </div>
@@ -77,10 +78,11 @@ function Home() {
 
       <div className="hero-media">
         <img src={img} alt="Portrait d'Andry" />
-        <div className="hero-note">Laravel · Symfony · React</div>
+        <div className="hero-note">{t("home.tech")}</div>
       </div>
     </section>
   );
 }
 
 export default Home;
+

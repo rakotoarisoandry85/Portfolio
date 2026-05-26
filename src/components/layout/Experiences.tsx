@@ -1,5 +1,5 @@
-import Title from "../Title";
-import AnimatedContent from "../AnimatedContent";
+import Title from "../ux/Title";
+import AnimatedContent from "../ux/AnimatedContent";
 import { useNavigation } from "../../hooks/NavigationContext";
 
 import imgCSS from "../../assets/techno/css.png";
@@ -21,6 +21,7 @@ import logoChine from "../../assets/companies/logoChine.png";
 import upskill from "../../assets/companies/upskill.png";
 import MoneyMaker from "../../assets/companies/MoneyMaker.png";
 import bfm from "../../assets/companies/bfm.png";
+import { useLanguage } from "../../hooks/LanguageContext";
 
 const skills = [
     { id: 1,  name: "HTML",         image: imgHTML     },
@@ -37,81 +38,82 @@ const skills = [
     { id: 12, name: "Docker",       image: imgDOCKER   },
 ];
 
-const experiences = [
-    {
-        id: 1,
-        role: "Stagiaire Développeur d'application",
-        company: "Banque Foibe Madagascar",
-        period: "Février 2026 - Avril 2026",
-        description: [
-            "Exportation des données de format Excel vers l'application.",
-            "Mise en place de FastAPI de l'application.",
-            "Calcul des scores de conformité.",
-        ],
-        image: bfm,
-    },
-    {
-        id: 2,
-        role: "Développeur Web",
-        company: "Upskill",
-        period: "15 juin 2023 - Septembre 2025",
-        description: [
-            "Cadrage des photos des utilisateurs du site (Formateurs, Apprenants,…).",
-            "Mise en place du filtrage des projets de formation.",
-            "Gestion des événements du calendrier de l'application.",
-            "Synchronisation des évènements avec Google Calendar.",
-        ],
-        image: upskill,
-    },
-    {
-        id: 3,
-        role: "Développeur Web",
-        company: "Ambassade de Chine",
-        period: "Janvier 2023 - Septembre 2023",
-        description: [
-            "Création de pages web mettant en valeur les richesses culturelles de la Chine et de Madagascar.",
-            "Mise en place d'un back-office pour organiser et gérer les évènements.",
-        ],
-        image: logoChine,
-    },
-    {
-        id: 4,
-        role: "Stagiaire Développeur Web",
-        company: "DPE",
-        period: "Octobre 2022 - Décembre 2022",
-        description: [
-            "Migration des données Excel en base de donnée relationnelle (MySql).",
-            "Création d'une interface de consultation et de recherche des données.",
-        ],
-        image: dpe,
-    },
-    {
-        id: 5,
-        role: "Développeur Web",
-        company: "ThinkNat",
-        period: "Mars 2022 - Septembre 2022",
-        description: [
-            "Mise en valeur des produits artisanaux et locaux sur le site.",
-            "Mise en place d'un back-office pour organiser et gérer les produits.",
-        ],
-        image: thinknat,
-    },
-    {
-        id: 6,
-        role: "Responsable de site",
-        company: "Money Maker",
-        period: "Février 2010 - Janvier 2021",
-        description: [
-            "Gestion de recettes journalières des machines à sous et des ressources humaines.",
-            "Supervision du personnel.",
-        ],
-        image: MoneyMaker,
-    },
-];
-
 const Experiences = () => {
     const { getSectionKey } = useNavigation();
+    const { t } = useLanguage();
     const animKey = getSectionKey("Experiences");
+
+    const experiencesList = [
+        {
+            id: 1,
+            role: t("experiences.internDeveloper"),
+            company: t("experiences.bfm"),
+            period: t("experiences.bfmPeriod"),
+            description: [
+                t("experiences.bfmTask1"),
+                t("experiences.bfmTask2"),
+                t("experiences.bfmTask3"),
+            ],
+            image: bfm,
+        },
+        {
+            id: 2,
+            role: t("experiences.webDeveloper"),
+            company: t("experiences.upskill"),
+            period: t("experiences.upskillPeriod"),
+            description: [
+                t("experiences.upskillTask1"),
+                t("experiences.upskillTask2"),
+                t("experiences.upskillTask3"),
+                t("experiences.upskillTask4"),
+            ],
+            image: upskill,
+        },
+        {
+            id: 3,
+            role: t("experiences.webDeveloper"),
+            company: t("experiences.chinaEmbassy"),
+            period: t("experiences.chinaEmbassyPeriod"),
+            description: [
+                t("experiences.chinaTask1"),
+                t("experiences.chinaTask2"),
+            ],
+            image: logoChine,
+        },
+        {
+            id: 4,
+            role: t("experiences.internWeb"),
+            company: t("experiences.dpe"),
+            period: t("experiences.dpePeriod"),
+            description: [
+                t("experiences.dpeTask1"),
+                t("experiences.dpeTask2"),
+            ],
+            image: dpe,
+        },
+        {
+            id: 5,
+            role: t("experiences.webDeveloper"),
+            company: t("experiences.thinkNat"),
+            period: t("experiences.thinkNatPeriod"),
+            description: [
+                t("experiences.thinkNatTask1"),
+                t("experiences.thinkNatTask2"),
+            ],
+            image: thinknat,
+        },
+        {
+            id: 6,
+            role: t("experiences.siteManager"),
+            company: t("experiences.moneyMaker"),
+            period: t("experiences.moneyMakerPeriod"),
+            description: [
+                t("experiences.moneyMakerTask1"),
+                t("experiences.moneyMakerTask2"),
+            ],
+            image: MoneyMaker,
+        },
+    ];
 
     return (
         <section className="section-shell" id="Experiences">
@@ -130,11 +132,9 @@ const Experiences = () => {
                 threshold={0.1}
                 delay={0}
             >
-                <Title title="Expériences" />
+                <Title title={t("experiences.title")} />
                 <p className="section-intro">
-                    Une progression construite entre stages, missions en entreprise et
-                    projets freelance, avec un fil conducteur : livrer des outils web
-                    utiles, structurés et faciles à faire évoluer.
+                    {t("experiences.description")}
                 </p>
             </AnimatedContent>
 
@@ -168,7 +168,7 @@ const Experiences = () => {
 
                 {/* ── Cartes expériences : entrée en cascade depuis la droite */}
                 <div className="experience-list-wrap">
-                    {experiences.map((experience) => (
+                    {experiencesList.map((experience) => (
                         <AnimatedContent
                             key={`exp-card-${experience.id}-${animKey}`}
                             distance={80}

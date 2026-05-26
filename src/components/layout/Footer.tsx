@@ -1,6 +1,10 @@
 import { Facebook, Keyboard, Linkedin, Youtube } from "lucide-react"
+import { useLanguage } from "../../hooks/LanguageContext"
 
 const Footer = () => {
+    const { t } = useLanguage();
+    const year = new Date().getFullYear();
+
     return (
         <footer className="site-footer" id="Contact">
             <div className="section-shell footer-shell">
@@ -13,7 +17,7 @@ const Footer = () => {
                         ANDRY <span className="text-[var(--color-primary)]">DEV</span>
                     </p>
                     <p className="text-[var(--color-muted)]">
-                        Copyright © {new Date().getFullYear()} - Tous droits réservés
+                        Copyright © {year} - {t("footer.copyright")}
                     </p>
                 </div>
             </aside>

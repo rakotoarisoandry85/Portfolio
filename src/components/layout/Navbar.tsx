@@ -1,23 +1,27 @@
 import { useState } from "react";
 import { Keyboard, Menu, X } from "lucide-react";
 import { useNavigation } from "../../hooks/NavigationContext";
-import ThemeToggle from "../ThemeToggle";
+import { useLanguage } from "../../hooks/LanguageContext";
 
-const navLinks = [
-  { id: "Home",        label: "Accueil"      },
-  { id: "About",       label: "À propos"     },
-  { id: "Experiences", label: "Expériences"  },
-  { id: "Projects",    label: "Projets"      },
-];
+import LanguageToggle from "../ux/LanguageToggle";
+import ThemeToggle from "../ux/ThemeToggle";
 
 function Navbar(): JSX.Element {
   const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
   const { navigateTo } = useNavigation();
+  const { t } = useLanguage();
+
+  const navLinks = [
+    { id: "Home",        label: t("nav.home")      },
+    { id: "About",       label: t("nav.about")     },
+    { id: "Experiences", label: t("nav.experiences")  },
+    { id: "Projects",    label: t("nav.projects")      },
+  ];
 
   const handleNavClick = (id: string): void => {
     navigateTo(id);
     setIsMobileMenuOpen(false);
-  };
+  }
 
   return (
     <>
@@ -52,6 +56,7 @@ function Navbar(): JSX.Element {
           <div className="flex items-center gap-2">
             {/* Visible uniquement en desktop */}      
           
+            <LanguageToggle />
             <ThemeToggle />
        
             {/* Burger mobile */}
@@ -86,6 +91,7 @@ function Navbar(): JSX.Element {
 
         {/* Toggle aussi disponible dans le menu mobile */}
         <div className="px-4 py-2 border-t border-[var(--color-line)]">
+          <LanguageToggle />
           <ThemeToggle />
         </div>
       </div>
