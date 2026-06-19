@@ -8,7 +8,7 @@ function ThemeToggle() {
     <button
       type="button"
       onClick={toggleTheme}
-      className="theme-toggle-btn"
+      className="theme-toggle-btn "
       aria-label={isDark ? "Passer en mode clair" : "Passer en mode sombre"}
     >
       {isDark ? <Sun size={20} /> : <Moon size={20} />}

@@ -42,6 +42,58 @@ const frTranslations = {
     viewProjects: "Voir mes projets",
     contact: "Contactez-moi",
   },
+  skills: {
+    title: "Compétences",
+    description: "Les technologies que j’utilise pour concevoir, développer et déployer des applications web modernes.",
+    html: {
+      name: "HTML",
+      description: "Langage de base du web pour structurer le contenu des pages (titres, paragraphes, images, liens)."
+    },
+    css: {
+      name: "CSS",
+      description: "Langage de style pour mettre en forme les pages et rendre les interfaces responsive et animées."
+    },
+    javascript: {
+      name: "JavaScript",
+      description: "Langage de programmation qui rend les interfaces interactives et dynamiques côté client et serveur."
+    },
+    react: {
+      name: "React",
+      description: "Bibliothèque JavaScript pour créer des interfaces modernes basées sur des composants réutilisables."
+    },
+    nodejs: {
+      name: "Node.js",
+      description: "Environnement d’exécution JavaScript côté serveur pour construire des APIs rapides et scalables."
+    },
+    tailwind: {
+      name: "Tailwind CSS",
+      description: "Framework CSS utilitaire pour construire rapidement des interfaces modernes directement dans le HTML."
+    },
+    typescript: {
+      name: "TypeScript",
+      description: "Surcouche de JavaScript avec typage statique pour plus de fiabilité et de maintenabilité."
+    },
+    php: {
+      name: "PHP",
+      description: "Langage backend populaire pour développer des applications web et des APIs."
+    },
+    laravel: {
+      name: "Laravel",
+      description: "Framework PHP élégant pour créer des applications web rapidement avec une architecture claire."
+    },
+    symfony: {
+      name: "Symfony",
+      description: "Framework PHP robuste et modulaire, idéal pour les projets complexes et bien structurés."
+    },
+    python: {
+      name: "Python",
+      description: "Langage polyvalent utilisé en backend, automatisation, data science et machine learning."
+    },
+    docker: {
+      name: "Docker",
+      description: "Outil de conteneurisation pour standardiser les environnements et simplifier le déploiement."
+    }
+  },
   about: {
     title: "À propos",
     description:
@@ -119,6 +171,9 @@ const frTranslations = {
     battleship: "Mini Jeu de Combat Naval",
     battleshipDesc:
       "Jeu React joueur contre IA avec placement de navires, tirs alternés et logique de victoire.",
+    landingpage: "Site web Professionnel",
+    landingpageDesc:
+      "Conception d'un site web permettant de mettre en avant les produits, les valeurs et l'histoire de l'entreprise.",
   },
   footer: {
     copyright: "Tous droits réservés",
@@ -151,9 +206,62 @@ const enTranslations = {
     viewProjects: "View my projects",
     contact: "Contact me",
   },
+  skills: {
+    title: "Skills",
+    description: "The technologies I use to design, build and deploy modern web applications.",
+    html: {
+      name: "HTML",
+      description: "Basic web language for structuring page content (headings, paragraphs, images, links)."
+    },
+    css: {
+      name: "CSS",
+      description: "Style language for shaping pages and making interfaces responsive and animated."
+    },
+    javascript: {
+      name: "JavaScript",
+      description: "Programming language that makes interfaces interactive and dynamic on client and server."
+    },
+    react: {
+      name: "React",
+      description: "JavaScript library for building modern interfaces based on reusable components."
+    },
+    nodejs: {
+      name: "Node.js",
+      description: "JavaScript runtime on the server side for building fast and scalable APIs."
+    },
+    tailwind: {
+      name: "Tailwind CSS",
+      description: "Utility-first CSS framework to build modern interfaces directly in HTML quickly."
+    },
+    typescript: {
+      name: "TypeScript",
+      description: "JavaScript superset with static typing for more reliability and maintainability."
+    },
+    php: {
+      name: "PHP",
+      description: "Popular backend language for developing web applications and APIs."
+    },
+    laravel: {
+      name: "Laravel",
+      description: "Elegant PHP framework to create web applications quickly with a clear architecture."
+    },
+    symfony: {
+      name: "Symfony",
+      description: "Robust and modular PHP framework, ideal for complex and well-structured projects."
+    },
+    python: {
+      name: "Python",
+      description: "Versatile language used in backend, automation, data science and machine learning."
+    },
+    docker: {
+      name: "Docker",
+      description: "Containerization tool to standardize environments and simplify deployment."
+    }
+  },
   about: {
     title: "About",
-    description:"My profile combines web development, digital project management and a curiosity for artificial intelligence. I enjoy turning concrete needs into simple, consistent and maintainable solutions.",
+    description:
+      "My profile combines web development, digital project management and a curiosity for artificial intelligence. I enjoy turning concrete needs into simple, consistent and maintainable solutions.",
     frontend: "Frontend Developer",
     frontendDesc: "I build readable, responsive and easy-to-navigate interfaces.",
     backend: "Backend Developer",
@@ -227,6 +335,9 @@ const enTranslations = {
     battleship: "Mini Naval Combat Game",
     battleshipDesc:
       "React game player vs AI with ship placement, alternating shots and victory logic.",
+    landingpage: "Professional Website",
+    landingpageDesc:
+      "Design of a website to showcase the company's products, values and history.",
   },
   footer: {
     copyright: "All rights reserved",
@@ -236,7 +347,6 @@ const enTranslations = {
     backToTop: "Back to top",
   },
 };
-
 // ─── Translation map ──────────────────────────────────────────────────────────
 
 const translations: Record<Language, typeof frTranslations> = {

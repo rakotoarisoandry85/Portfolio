@@ -23,26 +23,85 @@ import MoneyMaker from "../../assets/companies/MoneyMaker.png";
 import bfm from "../../assets/companies/bfm.png";
 import { useLanguage } from "../../hooks/LanguageContext";
 
-const skills = [
-    { id: 1,  name: "HTML",         image: imgHTML     },
-    { id: 2,  name: "CSS",          image: imgCSS      },
-    { id: 3,  name: "JavaScript",   image: imgJS       },
-    { id: 4,  name: "React",        image: imgREACT    },
-    { id: 5,  name: "Node.js",      image: imgNODE     },
-    { id: 6,  name: "Tailwind CSS", image: imgTAILWIND },
-    { id: 7,  name: "TypeScript",   image: imgTYPE     },
-    { id: 8,  name: "PHP",          image: imgPHP      },
-    { id: 9,  name: "Laravel",      image: imgLARAVEL  },
-    { id: 10, name: "Symfony",      image: imgSYMFONY  },
-    { id: 11, name: "Python",       image: imgPYTHON   },
-    { id: 12, name: "Docker",       image: imgDOCKER   },
-];
-
 const Experiences = () => {
     const { getSectionKey } = useNavigation();
     const { t } = useLanguage();
     const animKey = getSectionKey("Experiences");
 
+const skills = [
+  {
+    id: 1,
+    name: t('skills.html.name'),
+    image: imgHTML,
+    description: t('skills.html.description'),
+  },
+  {
+    id: 2,
+    name: t('skills.css.name'),
+    image: imgCSS,
+    description: t('skills.css.description'),
+  },
+  {
+    id: 3,
+    name: t('skills.javascript.name'),
+    image: imgJS,
+    description: t('skills.javascript.description'),
+  },
+  {
+    id: 4,
+    name: t('skills.react.name'),
+    image: imgREACT,
+    description: t('skills.react.description'),
+  },
+  {
+    id: 5,
+    name: t('skills.nodejs.name'),
+    image: imgNODE,
+    description: t('skills.nodejs.description'),
+  },
+  {
+    id: 6,
+    name: t('skills.tailwind.name'),
+    image: imgTAILWIND,
+    description: t('skills.tailwind.description'),
+  },
+  {
+    id: 7,
+    name: t('skills.typescript.name'),
+    image: imgTYPE,
+    description: t('skills.typescript.description'),
+  },
+  {
+    id: 8,
+    name: t('skills.php.name'),
+    image: imgPHP,
+    description: t('skills.php.description'),
+  },
+  {
+    id: 9,
+    name: t('skills.laravel.name'),
+    image: imgLARAVEL,
+    description: t('skills.laravel.description'),
+  },
+  {
+    id: 10,
+    name: t('skills.symfony.name'),
+    image: imgSYMFONY,
+    description: t('skills.symfony.description'),
+  },
+  {
+    id: 11,
+    name: t('skills.python.name'),
+    image: imgPYTHON,
+    description: t('skills.python.description'),
+  },
+  {
+    id: 12,
+    name: t('skills.docker.name'),
+    image: imgDOCKER,
+    description: t('skills.docker.description'),
+  },
+];
     const experiencesList = [
         {
             id: 1,
@@ -157,7 +216,7 @@ const Experiences = () => {
                     <aside className="skills-panel" aria-label="Technologies maîtrisées">
                         <div className="skills-grid">
                             {skills.map((skill) => (
-                                <div key={skill.id} className="skill-tile">
+                                <div key={skill.id} className="skill-tile tooltip " data-tip={skill.description}>
                                     <img src={skill.image} alt="" aria-hidden="true" />
                                     <span>{skill.name}</span>
                                 </div>

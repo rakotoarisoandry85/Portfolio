@@ -12,6 +12,7 @@ import img11 from "../../assets/projects/11.png";
 import img12 from "../../assets/projects/12.png";
 import img13 from "../../assets/projects/13.png";
 import img14 from "../../assets/projects/14.png";
+import img15 from "../../assets/projects/15.png";
 
 
 const Projects = () => {
@@ -90,6 +91,15 @@ const Projects = () => {
       demoLink: "https://react-combat-naval.vercel.app/",
       repoLink: "https://github.com/rakotoarisoandry85/react_combat_naval.git",
       image: img14,
+    },
+    {
+      id: 9,
+      title: t("projects.landingpage"),
+      description: t("projects.landingpageDesc"),
+      technologies: ["React", "JavaScript", "CSS"],
+      demoLink: "https://landing-page-robison.vercel.app",
+      repoLink: "#",
+      image: img15,
     },
   ];
 
