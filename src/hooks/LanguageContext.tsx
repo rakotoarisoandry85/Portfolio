@@ -181,7 +181,7 @@ const frTranslations = {
     description:
       "Un projet, une opportunité ou simplement envie d'échanger ? Écrivez-moi et je vous répondrai rapidement.",
     emailLabel: "Email",
-    email: "rakotoarisoandry85@gmail.com",
+    email: "rktsoandry@gmail.com",
     locationLabel: "Localisation",
     location: "Antananarivo, Madagascar",
     availabilityLabel: "Disponibilité",
@@ -368,7 +368,7 @@ const enTranslations = {
     description:
       "A project, an opportunity or just want to chat? Send me a message and I'll get back to you quickly.",
     emailLabel: "Email",
-    email: "rakotoarisoandry85@gmail.com",
+    email: "rktsoandry@gmail.com",
     locationLabel: "Location",
     location: "Antananarivo, Madagascar",
     availabilityLabel: "Availability",
