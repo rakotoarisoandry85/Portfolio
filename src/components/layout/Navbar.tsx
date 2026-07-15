@@ -16,6 +16,7 @@ function Navbar(): JSX.Element {
     { id: "About",       label: t("nav.about")     },
     { id: "Experiences", label: t("nav.experiences")  },
     { id: "Projects",    label: t("nav.projects")      },
+    { id: "Contact",     label: t("nav.contact")   },
   ];
 
   const handleNavClick = (id: string): void => {

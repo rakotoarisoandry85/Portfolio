@@ -5,9 +5,7 @@ import { useNavigation } from "../../hooks/NavigationContext";
 import AnimatedContent from "../ux/AnimatedContent";
 import { useLanguage } from "../../hooks/LanguageContext";
 
-const handleAnimationComplete = () => {
-  console.log('Animation completed!');
-};
+const handleAnimationComplete = () => {};
 
 function Home() {
     const { getSectionKey } = useNavigation();
@@ -36,7 +34,7 @@ function Home() {
             animateBy="words"
             direction="top"
             onAnimationComplete={handleAnimationComplete}
-            className="text-9xl mb-8"
+            className="hero-lead"
           />
         </div>
         

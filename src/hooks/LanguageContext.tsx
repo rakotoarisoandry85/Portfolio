@@ -26,6 +26,7 @@ const frTranslations = {
     about: "À propos",
     experiences: "Expériences",
     projects: "Projets",
+    contact: "Contact",
   },
   home: {
     greeting: "Bonjour, je suis",
@@ -164,7 +165,7 @@ const frTranslations = {
       "Module de gestion des lieux et des salles conçu pour simplifier l'organisation des sessions de formation.",
     formafusionCatalogue: "Catalogue Formafusion",
     formafusionCatalogueDesc:
-      "Catalogue de formations avec des fonctionnalités de gestion et de consultation adaptées aux centres de formation.",
+      "Catalogue de formations avec des fonctionnalit��s de gestion et de consultation adaptées aux centres de formation.",
     pokedex: "Pokédex",
     pokedexDesc:
       "Application fullstack avec filtres, tri, pagination, détails animés et interface responsive.",
@@ -174,6 +175,28 @@ const frTranslations = {
     landingpage: "Site web Professionnel",
     landingpageDesc:
       "Conception d'un site web permettant de mettre en avant les produits, les valeurs et l'histoire de l'entreprise.",
+  },
+  contact: {
+    title: "Contact",
+    description:
+      "Un projet, une opportunité ou simplement envie d'échanger ? Écrivez-moi et je vous répondrai rapidement.",
+    emailLabel: "Email",
+    email: "rakotoarisoandry85@gmail.com",
+    locationLabel: "Localisation",
+    location: "Antananarivo, Madagascar",
+    availabilityLabel: "Disponibilité",
+    availability: "Ouvert aux nouvelles opportunités",
+    nameLabel: "Nom",
+    namePlaceholder: "Votre nom",
+    emailFieldLabel: "Email",
+    emailPlaceholder: "vous@exemple.com",
+    messageLabel: "Message",
+    messagePlaceholder: "Parlez-moi de votre projet…",
+    send: "Envoyer le message",
+    nameError: "Veuillez indiquer votre nom.",
+    emailError: "Veuillez saisir une adresse email valide.",
+    messageError: "Votre message doit contenir au moins 10 caractères.",
+    success: "Merci ! Votre logiciel de messagerie va s'ouvrir pour finaliser l'envoi.",
   },
   footer: {
     copyright: "Tous droits réservés",
@@ -190,6 +213,7 @@ const enTranslations = {
     about: "About",
     experiences: "Experiences",
     projects: "Projects",
+    contact: "Contact",
   },
   home: {
     greeting: "Hello, I am",
@@ -338,6 +362,28 @@ const enTranslations = {
     landingpage: "Professional Website",
     landingpageDesc:
       "Design of a website to showcase the company's products, values and history.",
+  },
+  contact: {
+    title: "Contact",
+    description:
+      "A project, an opportunity or just want to chat? Send me a message and I'll get back to you quickly.",
+    emailLabel: "Email",
+    email: "rakotoarisoandry85@gmail.com",
+    locationLabel: "Location",
+    location: "Antananarivo, Madagascar",
+    availabilityLabel: "Availability",
+    availability: "Open to new opportunities",
+    nameLabel: "Name",
+    namePlaceholder: "Your name",
+    emailFieldLabel: "Email",
+    emailPlaceholder: "you@example.com",
+    messageLabel: "Message",
+    messagePlaceholder: "Tell me about your project…",
+    send: "Send message",
+    nameError: "Please enter your name.",
+    emailError: "Please enter a valid email address.",
+    messageError: "Your message must be at least 10 characters.",
+    success: "Thank you! Your email client will open to finish sending.",
   },
   footer: {
     copyright: "All rights reserved",

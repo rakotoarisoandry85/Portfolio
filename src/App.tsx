@@ -1,4 +1,5 @@
 import About from "./components/layout/About";
+import Contact from "./components/layout/Contact";
 import Experiences from "./components/layout/Experiences";
 import Footer from "./components/layout/Footer";
 
@@ -22,6 +23,7 @@ export default function App() {
             <About />
             <Experiences />
             <Projects />
+            <Contact />
           </main>
           <ScrollToHomeButton />
           <Footer />
