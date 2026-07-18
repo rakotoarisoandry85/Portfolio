@@ -26,7 +26,7 @@ const Footer = () => {
                     <a href="https://github.com/rakotoarisoandry85" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
                         <Github className="w-5 h-5" aria-hidden="true" />
                     </a>
-                    <a href="https://www.linkedin.com/in/andry-rakotoarison" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+                    <a href="https://www.linkedin.com/in/andry-rakotoarisoa-156a49238/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
                         <Linkedin className="w-5 h-5" aria-hidden="true" />
                     </a>
                     <a href="https://www.youtube.com/@andrydev" target="_blank" rel="noopener noreferrer" aria-label="YouTube">
