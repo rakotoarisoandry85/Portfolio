@@ -13,6 +13,7 @@ import img12 from "../../assets/projects/12.png";
 import img13 from "../../assets/projects/13.png";
 import img14 from "../../assets/projects/14.png";
 import img15 from "../../assets/projects/15.png";
+import img16 from "../../assets/projects/16.png";
 
 
 const Projects = () => {
@@ -101,6 +102,15 @@ const Projects = () => {
       repoLink: "#",
       image: img15,
     },
+    {
+      id: 10,
+      title: t("projects.appDigitalContract"),
+      description: t("projects.appDigitalContractDesc"),
+      technologies: [ "JavaScript", "CSS","FastAPI","Python","PHP"],
+      demoLink: "#",
+      repoLink: "#",
+      image: img16,
+    }
   ];
 
   return (

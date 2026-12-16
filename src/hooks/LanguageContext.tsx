@@ -110,6 +110,11 @@ const frTranslations = {
   experiences: {
     title: "Expériences",
     description: "Une progression construite entre stages, missions en entreprise et projets freelance, avec un fil conducteur : livrer des outils web utiles, structurés et faciles à faire évoluer.",
+    basan: "Basan",
+    basanPeriod: "Juillet 2026 - Aujourd'hui",
+    basanTask1: "Améliorer la productivité du service juridique.",
+    basanTask2: "Réduire les traitements manuels.",
+    basanTask3: "Faciliter la collaboration entre les différents intervenants et garantir une meilleure traçabilité et sécurisation des engagements contractuels.",
     internDeveloper: "Développeur Applicatif Stagiaire",
     bfm: "Banque Foibe Madagascar",
     bfmPeriod: "Février 2026 - Avril 2026",
@@ -143,6 +148,7 @@ const frTranslations = {
     moneyMakerTask1:
       "Gestion des recettes journalières des machines à sous et des ressources humaines.",
     moneyMakerTask2: "Supervision du personnel.",
+    webDeveloper2: "Développeur Web Confirmé",
   },
   projects: {
     title: "Projets",
@@ -175,6 +181,9 @@ const frTranslations = {
     landingpage: "Site web Professionnel",
     landingpageDesc:
       "Conception d'un site web permettant de mettre en avant les produits, les valeurs et l'histoire de l'entreprise.",
+    appDigitalContract: "App Digital Contract",
+    appDigitalContractDesc:
+      "Une plateforme web destinée à centraliser, automatiser et sécuriser la gestion du cycle de vie des contrats au sein d’une organisation.",
   },
   contact: {
     title: "Contact",
@@ -297,6 +306,11 @@ const enTranslations = {
   experiences: {
     title: "Experiences",
     description: "A progression built between internships, company missions and freelance projects, with a common thread: delivering useful, structured and easy-to-develop web tools.",
+    basan: "Basan",
+    basanPeriod: "July 2026 - Present",
+    basanTask1: "Improve the productivity of the legal department.",
+    basanTask2: "Reduce manual processing.",
+    basanTask3: "Facilitate collaboration between stakeholders and ensure better traceability and security of contractual commitments.",
     internDeveloper: "Application Developer Intern",
     bfm: "Banque Foibe Madagascar",
     bfmPeriod: "February 2026 - April 2026",
@@ -330,6 +344,7 @@ const enTranslations = {
     moneyMakerTask1:
       "Management of daily receipts from slot machines and human resources.",
     moneyMakerTask2: "Personnel supervision.",
+    webDeveloper2: "Experienced Web Developer",
   },
   projects: {
     title: "Projects",
@@ -362,6 +377,9 @@ const enTranslations = {
     landingpage: "Professional Website",
     landingpageDesc:
       "Design of a website to showcase the company's products, values and history.",
+    appDigitalContract: "App Digital Contract",
+    appDigitalContractDesc:
+      "A web platform designed to centralize, automate, and secure the management of the contract lifecycle within an organization.",
   },
   contact: {
     title: "Contact",

@@ -21,6 +21,8 @@ import logoChine from "../../assets/companies/logoChine.png";
 import upskill from "../../assets/companies/upskill.png";
 import MoneyMaker from "../../assets/companies/MoneyMaker.png";
 import bfm from "../../assets/companies/bfm.png";
+import Basan from "../../assets/companies/Logo_Basan.png";
+
 import { useLanguage } from "../../hooks/LanguageContext";
 
 const Experiences = () => {
@@ -105,6 +107,18 @@ const skills = [
     const experiencesList = [
         {
             id: 1,
+            role: t("experiences.webDeveloper2"),
+            company: t("experiences.basan"),
+            period: t("experiences.basanPeriod"),
+            description: [
+                t("experiences.basanTask1"),
+                t("experiences.basanTask2"),
+                t("experiences.basanTask3"),
+            ],
+            image: Basan,
+        },
+        {
+            id: 2,
             role: t("experiences.internDeveloper"),
             company: t("experiences.bfm"),
             period: t("experiences.bfmPeriod"),
@@ -116,7 +130,7 @@ const skills = [
             image: bfm,
         },
         {
-            id: 2,
+            id: 3,
             role: t("experiences.webDeveloper"),
             company: t("experiences.upskill"),
             period: t("experiences.upskillPeriod"),
@@ -129,7 +143,7 @@ const skills = [
             image: upskill,
         },
         {
-            id: 3,
+            id: 4,
             role: t("experiences.webDeveloper"),
             company: t("experiences.chinaEmbassy"),
             period: t("experiences.chinaEmbassyPeriod"),
@@ -140,7 +154,7 @@ const skills = [
             image: logoChine,
         },
         {
-            id: 4,
+            id: 5,
             role: t("experiences.internWeb"),
             company: t("experiences.dpe"),
             period: t("experiences.dpePeriod"),
@@ -151,7 +165,7 @@ const skills = [
             image: dpe,
         },
         {
-            id: 5,
+            id: 6,
             role: t("experiences.webDeveloper"),
             company: t("experiences.thinkNat"),
             period: t("experiences.thinkNatPeriod"),
@@ -162,7 +176,7 @@ const skills = [
             image: thinknat,
         },
         {
-            id: 6,
+            id: 7,
             role: t("experiences.siteManager"),
             company: t("experiences.moneyMaker"),
             period: t("experiences.moneyMakerPeriod"),
