@@ -64,9 +64,10 @@ function Navbar(): JSX.Element {
             <button
               type="button"
               onClick={() => setIsMobileMenuOpen(!isMobileMenuOpen)}
-              className="icon-button md:hidden"
+              className="icon-button"
               aria-label={isMobileMenuOpen ? "Fermer le menu" : "Ouvrir le menu"}
               aria-expanded={isMobileMenuOpen}
+              aria-controls="mobile-navigation"
             >
               {isMobileMenuOpen ? <X size={22} /> : <Menu size={22} />}
             </button>
@@ -76,7 +77,10 @@ function Navbar(): JSX.Element {
       </header>
 
       {/* ── Menu mobile ──────────────────────────────────────────── */}
-      <div className={`mobile-panel md:hidden ${isMobileMenuOpen ? "is-open" : ""}`}>
+      <div
+        id="mobile-navigation"
+        className={`mobile-panel ${isMobileMenuOpen ? "is-open" : ""}`}
+      >
         <nav aria-label="Navigation mobile">
           {navLinks.map((link) => (
             <button
@@ -99,7 +103,7 @@ function Navbar(): JSX.Element {
 
       {isMobileMenuOpen && (
         <div
-          className="mobile-overlay md:hidden"
+          className="mobile-overlay"
           onClick={() => setIsMobileMenuOpen(false)}
           aria-hidden="true"
         />
