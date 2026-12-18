@@ -155,7 +155,7 @@ a {
 }
 
 .section-shell {
-  padding-block: clamp(56px, 8vw, 88px);
+  padding-block: clamp(32px, 2vw, 88px);
 }
 
 .section-band {
@@ -1052,10 +1052,6 @@ a.contact-detail:focus-visible {
 }
 
 @media (max-width: 767px) {
-  .section-shell {
-    padding-block: 64px;
-  }
-
   .section-heading h2 {
     font-size: clamp(2rem, 7vw, 2.4rem);
   }
